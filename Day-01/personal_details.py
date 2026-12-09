@@ -1,0 +1,6 @@
+name = input()
+age = int(input())
+Qualification = input()
+College_name = input()
+City = input()
+print(f"My name is : {name} {age} years old \nMy qualification is : { Qualification} from {College_name }\nI'm from {City}")
